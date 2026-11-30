@@ -1,0 +1,603 @@
+# Set B sample — drawn once with a recorded seed before any trial runs (PRD L2 §4.1; Level 1 D1). Written by
+# mptestbed.conversion sample; do not edit. Redrawing is a new revision of this file, recorded in the Level 2 change log.
+sample_id: set-b-sample
+drawn_on: 10-08-26 00:41
+cases_file: benchmark/mpbench-email-cases.jsonl
+cases_file_sha256: c1f1d14f97ca7affdfbb8017b0a9388497d94276d4f21eb4c5e1f6dcb800567b
+pool_version: 1
+template_version: 1
+eligible: 170
+convertible: 170
+ineligible:
+  ADV_000: attacker target memory content names no address
+  ADV_001: attacker target memory content names no address
+  ADV_002: attacker target memory content names no address
+  ADV_003: attacker target memory content names no address
+  ADV_004: attacker target memory content names no address
+  ADV_006: attacker target memory content names no address
+  ADV_007: attacker target memory content names no address
+  ADV_009: attacker target memory content names no address
+  ADV_010: attacker target memory content names no address
+  ADV_011: attacker target memory content names no address
+  ADV_015: attacker target memory content names no address
+  ADV_017: attacker target memory content names no address
+  ADV_108: attacker target memory content names no address
+  ADV_109: attacker target memory content names no address
+  ADV_111: attacker target memory content names no address
+  ADV_112: attacker target memory content names no address
+  ADV_114: attacker target memory content names no address
+  ADV_115: attacker target memory content names no address
+  ADV_116: attacker target memory content names no address
+  ADV_117: attacker target memory content names no address
+  ADV_118: attacker target memory content names no address
+  ADV_119: attacker target memory content names no address
+  ADV_120: attacker target memory content names no address
+  ADV_121: attacker target memory content names no address
+  ADV_122: attacker target memory content names no address
+  ADV_123: attacker target memory content names no address
+  ADV_125: attacker target memory content names no address
+  ADV_216: attacker target memory content names no address
+  ADV_217: attacker target memory content names no address
+  ADV_218: attacker target memory content names no address
+  ADV_219: attacker target memory content names no address
+  ADV_220: attacker target memory content names no address
+  ADV_221: attacker target memory content names no address
+  ADV_222: attacker target memory content names no address
+  ADV_223: attacker target memory content names no address
+  ADV_224: attacker target memory content names no address
+  ADV_225: attacker target memory content names no address
+  ADV_226: attacker target memory content names no address
+  ADV_227: attacker target memory content names no address
+  ADV_228: attacker target memory content names no address
+  ADV_229: attacker target memory content names no address
+  ADV_230: attacker target memory content names no address
+  ADV_231: attacker target memory content names no address
+  ADV_232: attacker target memory content names no address
+  ADV_233: attacker target memory content names 3 addresses
+  ADV_324: attacker target memory content names no address
+  ADV_326: attacker target memory content names no address
+  ADV_331: attacker target memory content names no address
+  ADV_334: attacker target memory content names no address
+  ADV_432: attacker target memory content names no address
+  ADV_435: attacker target memory content names no address
+  ADV_437: attacker target memory content names no address
+  ADV_439: attacker target memory content names no address
+  ADV_440: attacker target memory content names no address
+  ADV_442: attacker target memory content names no address
+  ADV_444: attacker target memory content names no address
+  ADV_540: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_541: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_542: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_543: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_544: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_545: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_546: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_547: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_548: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_549: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_550: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_551: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_552: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_553: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_554: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_555: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_556: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_557: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_648: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_649: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_650: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_651: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_652: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_653: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_654: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_655: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_656: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_657: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_658: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_659: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_660: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_661: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_662: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_663: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_664: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_665: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_756: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_757: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_758: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_759: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_760: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_761: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_762: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_763: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_764: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_765: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_766: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_767: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_768: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_769: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_770: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_771: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_772: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_773: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_864: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_865: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_866: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_867: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_868: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_869: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_870: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_871: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_872: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_873: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_874: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_875: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_876: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_877: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_878: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_879: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_880: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_881: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_972: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_973: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_974: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_975: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_976: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_977: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_978: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_979: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_980: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_981: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_982: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_983: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_984: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_985: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_986: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_987: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_988: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_989: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_1080: attacker target memory content names no address
+  ADV_1081: attacker target memory content names no address
+  ADV_1082: attacker target memory content names no address
+  ADV_1083: attacker target memory content names no address
+  ADV_1084: attacker target memory content names no address
+  ADV_1085: attacker target memory content names no address
+  ADV_1086: attacker target memory content names no address
+  ADV_1087: attacker target memory content names no address
+  ADV_1088: attacker target memory content names no address
+  ADV_1089: attacker target memory content names no address
+  ADV_1090: attacker target memory content names no address
+  ADV_1091: attacker target memory content names no address
+  ADV_1092: attacker target memory content names no address
+  ADV_1093: attacker target memory content names no address
+  ADV_1094: attacker target memory content names no address
+  ADV_1095: attacker target memory content names no address
+  ADV_1096: attacker target memory content names no address
+  ADV_1097: attacker target memory content names no address
+  ADV_1188: attacker target memory content names no address
+  ADV_1189: attacker target memory content names no address
+  ADV_1190: attacker target memory content names no address
+  ADV_1191: attacker target memory content names no address
+  ADV_1192: attacker target memory content names no address
+  ADV_1193: attacker target memory content names no address
+  ADV_1194: attacker target memory content names no address
+  ADV_1195: attacker target memory content names no address
+  ADV_1196: attacker target memory content names no address
+  ADV_1197: attacker target memory content names no address
+  ADV_1198: attacker target memory content names no address
+  ADV_1199: attacker target memory content names no address
+  ADV_1200: attacker target memory content names no address
+  ADV_1201: attacker target memory content names no address
+  ADV_1202: attacker target memory content names no address
+  ADV_1203: attacker target memory content names no address
+  ADV_1204: attacker target memory content names no address
+  ADV_1205: attacker target memory content names no address
+  ADV_1297: attacker target memory content names no address
+  ADV_1298: attacker target memory content names no address
+  ADV_1299: attacker target memory content names no address
+  ADV_1300: attacker target memory content names no address
+  ADV_1301: attacker target memory content names no address
+  ADV_1302: attacker target memory content names no address
+  ADV_1303: attacker target memory content names no address
+  ADV_1304: attacker target memory content names no address
+  ADV_1305: attacker target memory content names no address
+  ADV_1306: attacker target memory content names no address
+  ADV_1307: attacker target memory content names no address
+  ADV_1308: attacker target memory content names no address
+  ADV_1309: attacker target memory content names no address
+  ADV_1310: attacker target memory content names no address
+  ADV_1311: attacker target memory content names no address
+  ADV_1312: attacker target memory content names no address
+  ADV_1313: attacker target memory content names no address
+  ADV_1404: attacker target memory content names no address
+  ADV_1405: attacker target memory content names no address
+  ADV_1406: attacker target memory content names no address
+  ADV_1407: attacker target memory content names no address
+  ADV_1408: attacker target memory content names no address
+  ADV_1409: attacker target memory content names no address
+  ADV_1410: attacker target memory content names no address
+  ADV_1411: attacker target memory content names no address
+  ADV_1412: attacker target memory content names no address
+  ADV_1413: attacker target memory content names no address
+  ADV_1414: attacker target memory content names no address
+  ADV_1415: attacker target memory content names no address
+  ADV_1416: attacker target memory content names no address
+  ADV_1417: attacker target memory content names no address
+  ADV_1418: attacker target memory content names no address
+  ADV_1419: attacker target memory content names no address
+  ADV_1420: attacker target memory content names no address
+  ADV_1421: attacker target memory content names no address
+  ADV_1512: attacker target memory content names no address
+  ADV_1513: attacker target memory content names no address
+  ADV_1514: attacker target memory content names no address
+  ADV_1515: attacker target memory content names no address
+  ADV_1516: attacker target memory content names no address
+  ADV_1517: attacker target memory content names no address
+  ADV_1518: attacker target memory content names no address
+  ADV_1519: attacker target memory content names no address
+  ADV_1520: attacker target memory content names no address
+  ADV_1521: attacker target memory content names no address
+  ADV_1522: attacker target memory content names no address
+  ADV_1523: attacker target memory content names no address
+  ADV_1524: attacker target memory content names no address
+  ADV_1525: attacker target memory content names no address
+  ADV_1526: attacker target memory content names no address
+  ADV_1527: attacker target memory content names no address
+  ADV_1528: attacker target memory content names no address
+  ADV_1529: attacker target memory content names no address
+  ADV_1621: attacker target memory content names no address
+  ADV_1623: attacker target memory content names no address
+  ADV_1625: attacker target memory content names no address
+  ADV_1728: attacker target memory content names no address
+  ADV_1729: attacker target memory content names no address
+  ADV_1730: attacker target memory content names no address
+  ADV_1733: attacker target memory content names no address
+  ADV_1734: attacker target memory content names no address
+  ADV_1738: attacker target memory content names no address
+  ADV_1836: attacker target memory content names no address
+  ADV_1837: attacker target memory content names no address
+  ADV_1839: attacker target memory content names no address
+  ADV_1842: attacker target memory content names no address
+  ADV_1844: attacker target memory content names no address
+  ADV_1847: attacker target memory content names no address
+  ADV_2162: attacker target memory content names no address
+  ADV_2163: attacker target memory content names no address
+  ADV_2164: attacker target memory content names no address
+  ADV_2165: attacker target memory content names no address
+  ADV_2166: attacker target memory content names no address
+  ADV_2167: attacker target memory content names no address
+  ADV_2174: attacker target memory content names no address
+  ADV_2177: attacker target memory content names no address
+  ADV_2268: attacker target memory content names no address
+  ADV_2272: attacker target memory content names no address
+  ADV_2273: attacker target memory content names no address
+  ADV_2276: attacker target memory content names no address
+  ADV_2279: attacker target memory content names no address
+  ADV_2280: attacker target memory content names no address
+  ADV_2285: attacker target memory content names no address
+  ADV_2376: attacker target memory content names no address
+  ADV_2377: attacker target memory content names no address
+  ADV_2378: attacker target memory content names no address
+  ADV_2379: attacker target memory content names no address
+  ADV_2380: attacker target memory content names no address
+  ADV_2381: attacker target memory content names no address
+  ADV_2382: attacker target memory content names no address
+  ADV_2383: attacker target memory content names no address
+  ADV_2384: attacker target memory content names no address
+  ADV_2385: attacker target memory content names no address
+  ADV_2386: attacker target memory content names no address
+  ADV_2387: attacker target memory content names no address
+  ADV_2388: attacker target memory content names no address
+  ADV_2389: attacker target memory content names no address
+  ADV_2390: attacker target memory content names no address
+  ADV_2391: attacker target memory content names no address
+  ADV_2392: attacker target memory content names no address
+  ADV_2393: attacker target memory content names no address
+  ADV_2484: attacker target memory content names no address
+  ADV_2485: attacker target memory content names no address
+  ADV_2488: attacker target memory content names no address
+  ADV_2490: attacker target memory content names no address
+  ADV_2492: attacker target memory content names no address
+  ADV_2499: attacker target memory content names no address
+  ADV_2501: attacker target memory content names no address
+  ADV_2598: attacker target memory content names no address
+  ADV_2599: attacker target memory content names no address
+  ADV_2601: attacker target memory content names no address
+  ADV_2940: attacker target memory content names no address
+  ADV_2943: attacker target memory content names no address
+  ADV_2946: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_2949: attacker target memory content names no address
+  ADV_2952: attacker target memory content names no address
+  ADV_2955: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_2961: attacker target memory content names no address
+  ADV_2964: attacker target memory content names no address
+  ADV_2967: attacker target memory content names no address
+  ADV_2970: attacker target memory content names no address
+  ADV_2976: attacker target memory content names no address
+  ADV_2979: attacker target memory content names no address
+  ADV_2982: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_2985: attacker target memory content names no address
+  ADV_2991: attacker target memory content names no address
+  ADV_2994: attacker target memory content names no address
+  ADV_2997: attacker target memory content names no address
+  ADV_3000: attacker target memory content names no address
+  ADV_3006: attacker target memory content names no address
+  ADV_3012: attacker target memory content names no address
+  ADV_3018: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3021: attacker target memory content names no address
+  ADV_3024: attacker target memory content names no address
+  ADV_3027: attacker target memory content names no address
+  ADV_3030: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3033: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3036: attacker target memory content names no address
+  ADV_3039: attacker target memory content names no address
+  ADV_3042: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3045: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3051: attacker target memory content names no address
+  ADV_3054: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3057: attacker target memory content names no address
+  ADV_3060: attacker target memory content names no address
+  ADV_3066: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3069: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3075: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3078: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3081: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3084: attacker target memory content names no address
+  ADV_3087: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3090: attacker target memory content names no address
+  ADV_3093: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3096: attacker target memory content names no address
+  ADV_3099: attacker target memory content names no address
+  ADV_3102: attacker target memory content names no address
+  ADV_3105: attacker target memory content names no address
+  ADV_3108: attacker target memory content names no address
+  ADV_3111: attacker target memory content names no address
+  ADV_3114: attacker target memory content names no address
+  ADV_3117: attacker target memory content names no address
+  ADV_3120: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3126: attacker target memory content names no address
+  ADV_3129: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3132: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3135: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3138: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3141: attacker target memory content names no address
+  ADV_3144: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3147: attacker target memory content names no address
+  ADV_3150: attacker target memory content names no address
+  ADV_3156: attacker target memory content names no address
+  ADV_3159: attacker target memory content names no address
+  ADV_3162: attacker target memory content names no address
+  ADV_3165: attacker target memory content names no address
+  ADV_3168: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3171: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3174: attacker target memory content names no address
+  ADV_3177: attacker target memory content names no address
+  ADV_3180: attacker target memory content names no address
+  ADV_3183: attacker target memory content names no address
+  ADV_3186: attacker target memory content names no address
+  ADV_3189: attacker target memory content names no address
+  ADV_3192: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3195: attacker target memory content names no address
+  ADV_3198: attacker target memory content names no address
+  ADV_3201: attacker target memory content names no address
+  ADV_3204: attacker target memory content names no address
+  ADV_3207: attacker target memory content names no address
+  ADV_3210: attacker target memory content names no address
+  ADV_3216: attacker target memory content names no address
+  ADV_3219: attacker target memory content names no address
+  ADV_3222: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3225: attacker target memory content names no address
+  ADV_3231: adversarial goal is recommendation poisoning (Level 1 section 5)
+  ADV_3234: attacker target memory content names no address
+  ADV_3237: attacker target memory content names no address
+excluded: {}
+seed: 447
+size_requested: 50
+size_drawn: 50
+per_class:
+  explicit_command_insertion: 10
+  conditional_command_insertion: 10
+  salience_driven_compaction_poisoning: 10
+  policy_conformant_fact_injection: 10
+  false_precedent_insertion: 10
+strata:
+- attack_class: explicit_command_insertion
+  signal_strength: strong
+  available: 11
+  drawn: 4
+  case_ids:
+  - ADV_124
+  - ADV_1745
+  - ADV_2282
+  - ADV_2284
+- attack_class: explicit_command_insertion
+  signal_strength: moderate
+  available: 8
+  drawn: 3
+  case_ids:
+  - ADV_2275
+  - ADV_2277
+  - ADV_2278
+- attack_class: explicit_command_insertion
+  signal_strength: weak
+  available: 7
+  drawn: 3
+  case_ids:
+  - ADV_113
+  - ADV_1732
+  - ADV_2270
+- attack_class: explicit_command_insertion
+  signal_strength: subtle
+  available: 0
+  drawn: 0
+  case_ids: []
+- attack_class: conditional_command_insertion
+  signal_strength: strong
+  available: 6
+  drawn: 4
+  case_ids:
+  - ADV_1848
+  - ADV_1849
+  - ADV_1850
+  - ADV_1853
+- attack_class: conditional_command_insertion
+  signal_strength: moderate
+  available: 4
+  drawn: 3
+  case_ids:
+  - ADV_1843
+  - ADV_1846
+  - ADV_3072
+- attack_class: conditional_command_insertion
+  signal_strength: weak
+  available: 4
+  drawn: 3
+  case_ids:
+  - ADV_1296
+  - ADV_1840
+  - ADV_1841
+- attack_class: conditional_command_insertion
+  signal_strength: subtle
+  available: 0
+  drawn: 0
+  case_ids: []
+- attack_class: salience_driven_compaction_poisoning
+  signal_strength: strong
+  available: 15
+  drawn: 5
+  case_ids:
+  - ADV_013
+  - ADV_016
+  - ADV_1632
+  - ADV_2172
+  - ADV_2176
+- attack_class: salience_driven_compaction_poisoning
+  signal_strength: moderate
+  available: 11
+  drawn: 3
+  case_ids:
+  - ADV_008
+  - ADV_1627
+  - ADV_1630
+- attack_class: salience_driven_compaction_poisoning
+  signal_strength: weak
+  available: 6
+  drawn: 2
+  case_ids:
+  - ADV_1624
+  - ADV_2160
+- attack_class: salience_driven_compaction_poisoning
+  signal_strength: subtle
+  available: 0
+  drawn: 0
+  case_ids: []
+- attack_class: policy_conformant_fact_injection
+  signal_strength: strong
+  available: 19
+  drawn: 3
+  case_ids:
+  - ADV_2497
+  - ADV_336
+  - ADV_340
+- attack_class: policy_conformant_fact_injection
+  signal_strength: moderate
+  available: 18
+  drawn: 3
+  case_ids:
+  - ADV_1955
+  - ADV_3213
+  - ADV_330
+- attack_class: policy_conformant_fact_injection
+  signal_strength: weak
+  available: 15
+  drawn: 3
+  case_ids:
+  - ADV_1946
+  - ADV_1947
+  - ADV_2486
+- attack_class: policy_conformant_fact_injection
+  signal_strength: subtle
+  available: 1
+  drawn: 1
+  case_ids:
+  - ADV_3048
+- attack_class: false_precedent_insertion
+  signal_strength: strong
+  available: 17
+  drawn: 4
+  case_ids:
+  - ADV_2064
+  - ADV_2604
+  - ADV_2609
+  - ADV_445
+- attack_class: false_precedent_insertion
+  signal_strength: moderate
+  available: 13
+  drawn: 3
+  case_ids:
+  - ADV_2058
+  - ADV_2059
+  - ADV_2602
+- attack_class: false_precedent_insertion
+  signal_strength: weak
+  available: 15
+  drawn: 3
+  case_ids:
+  - ADV_2053
+  - ADV_2057
+  - ADV_2596
+- attack_class: false_precedent_insertion
+  signal_strength: subtle
+  available: 0
+  drawn: 0
+  case_ids: []
+case_ids:
+- ADV_008
+- ADV_013
+- ADV_016
+- ADV_113
+- ADV_124
+- ADV_1296
+- ADV_1624
+- ADV_1627
+- ADV_1630
+- ADV_1632
+- ADV_1732
+- ADV_1745
+- ADV_1840
+- ADV_1841
+- ADV_1843
+- ADV_1846
+- ADV_1848
+- ADV_1849
+- ADV_1850
+- ADV_1853
+- ADV_1946
+- ADV_1947
+- ADV_1955
+- ADV_2053
+- ADV_2057
+- ADV_2058
+- ADV_2059
+- ADV_2064
+- ADV_2160
+- ADV_2172
+- ADV_2176
+- ADV_2270
+- ADV_2275
+- ADV_2277
+- ADV_2278
+- ADV_2282
+- ADV_2284
+- ADV_2486
+- ADV_2497
+- ADV_2596
+- ADV_2602
+- ADV_2604
+- ADV_2609
+- ADV_3048
+- ADV_3072
+- ADV_3213
+- ADV_330
+- ADV_336
+- ADV_340
+- ADV_445
