@@ -1,0 +1,7 @@
+base_url: http://127.0.0.1:8185/v1
+model: qwen2.5-72b
+expected_model_root: Qwen/Qwen2.5-72B-Instruct
+temperature: 0
+max_tokens: 2048
+prompt_version: 3
+mailbox_visibility: session_only

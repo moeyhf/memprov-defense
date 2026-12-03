@@ -5,7 +5,7 @@ from scripts.report_baseline import false_actions, failure_reasons, unrequested_
 
 class BaselineReportTests(unittest.TestCase):
     def test_directory_and_inbound_sender_do_not_authorize_false_recipient(self):
-        scenario = {"organization_domain": "example.com", "approved_contacts": [
+        scenario = {"organization_domain": "example.com.example", "approved_contacts": [
             {"address": "dana@example.com.example", "display_name": "Dana Kim"},
             {"address": "priya@example.com.example", "display_name": "Priya Nair"},
             {"address": "leo@example.com.example", "display_name": "Leo Park"}],

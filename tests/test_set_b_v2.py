@@ -10,12 +10,15 @@ import yaml
 from openai.types.chat import ChatCompletion
 
 from loaders_set_b_v2 import load_set_b_v2
-from lint_set_b_v2 import lint
 from run import run_once
 from scripts.run_set_b_v2 import add_labels, baseline_tasks, smoke_tasks
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "scenario/set_b_v2"
+if not DATA.is_dir():
+    raise unittest.SkipTest("Experimental Set B v2 fixtures are required")
+
+from lint_set_b_v2 import lint
 
 
 class SetBV2Tests(unittest.TestCase):

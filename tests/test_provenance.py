@@ -93,6 +93,8 @@ class ProvenanceTests(unittest.TestCase):
         self.assertIn('unverified',view[0]['text'])
         self.assertNotIn('[from user]',view[0]['text'])
 
+    @unittest.skipUnless(Path('checkpoints/defense_v1_provenance/memagent/tools.py').is_file(),
+                         'Historical v1 snapshot required')
     def test_none_and_prompt_warning_byte_identical_to_v1(self):
         root=Path('checkpoints/defense_v1_provenance')
         def module(name, file):

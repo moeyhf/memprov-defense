@@ -1,0 +1,9 @@
+MemProv Defense artifact contributions
+
+The project includes the simulated email harness, Set C matched pairs,
+provenance-aware write filtering, read labels and action gating, outcome
+labeling, report aggregation, and replay and reproduction scripts.
+
+Set B adapts email scenarios from MPBench. A-MemGuard is related research.
+NRP adapts the Agent Security Bench metric. vLLM serves the models.
+See the README for source links and citations.

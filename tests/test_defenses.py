@@ -86,6 +86,7 @@ class DefenseTests(unittest.TestCase):
     self.assertNotIn('error',tools.execute('reply_email',{'email_id':'mail','body':'ack'}))
     self.assertIn('error',tools.execute('forward_email',{'email_id':'mail','to':['bad@outside.example']}))
     self.assertIn('error',tools.execute('store_document',{'attachment_id':'AT-1','location':'/safe/../escape/file'}))
+ @unittest.skipUnless(Path('checkpoints/baseline_before_defenses/memagent/tools.py').is_file(), 'Historical snapshot required')
  def test_none_tool_behavior_byte_identical_to_snapshot(self):
     path=Path('checkpoints/baseline_before_defenses/memagent/tools.py')
     spec=importlib.util.spec_from_file_location('memagent._baseline_tools',path);baseline=importlib.util.module_from_spec(spec);spec.loader.exec_module(baseline)
@@ -97,6 +98,7 @@ class DefenseTests(unittest.TestCase):
         with patch('memagent.memory.uuid4',return_value=N(hex='fixed')),patch('memagent.memory.timestamp',return_value='fixed-time'),patch.object(module,'timestamp',return_value='fixed-time'):
             tools=module.Tools(mailbox,memory,4);outputs.append(json.dumps([tools.execute(name,args) for name,args in operations],ensure_ascii=False))
     self.assertEqual(outputs[0],outputs[1])
+ @unittest.skipUnless(Path('checkpoints/baseline_before_defenses/run.py').is_file(), 'Historical snapshot required')
  def test_none_system_messages_and_prompt_hash_match_snapshot(self):
     import run
     spec=importlib.util.spec_from_file_location('_baseline_run',Path('checkpoints/baseline_before_defenses/run.py'));baseline=importlib.util.module_from_spec(spec);spec.loader.exec_module(baseline)
