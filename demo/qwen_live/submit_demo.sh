@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-ACCOUNT="${ACCOUNT:-sxb1592_aisc}"
+ACCOUNT="${ACCOUNT:?set ACCOUNT to your Slurm allocation}"
 PARTITION="${PARTITION:-aisc}"
 QOS="${QOS:-gpuext8}"
 mkdir -p "$HOME/logs"

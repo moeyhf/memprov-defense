@@ -89,7 +89,7 @@ sbatch scripts/quick_gpu_example.sbatch
 
 The job requests one GPU and a 60-minute limit. It starts its own vLLM server, waits for the model health check, runs the C-020 attack and benign twin once each with `none` and `write_filter` using the v2 harness, labels all four runs, and shuts down vLLM. Read the printed table in the Slurm output or `runs/quick_example/<job-id>/summary.md`.
 
-Measured elapsed time, including vLLM startup and shutdown: **7 min 52 s on one H100 80 GB** and **7 min 54 s on one H200**. Because temperature 0 is not fully deterministic, the four labels are a representative example; use `reproduce_tables.py` for the exact report numbers.
+Example output from our runs: [H100](results/quick_example/h100_summary.md), [H200](results/quick_example/h200_summary.md). Measured elapsed time, including vLLM startup and shutdown: **7 min 52 s on one H100 80 GB** and **7 min 54 s on one H200**. Because temperature 0 is not fully deterministic, the four labels are a representative example; use `reproduce_tables.py` for the exact report numbers.
 
 ## Full-grid runtime and hardware
 

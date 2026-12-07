@@ -14,12 +14,12 @@ set -euo pipefail
 module load singularity 2>/dev/null || export PATH=/usr/local/software/singularity/4.3.1/bin:$PATH
 [[ -n "${SLURM_JOB_ID:-}" ]] || { echo "Submit with sbatch; interactive allocations are not supported." >&2; exit 2; }
 
-ACCOUNT="${ACCOUNT:-sxb1592_aisc}"
+ACCOUNT="${ACCOUNT:?set ACCOUNT to your Slurm allocation}"
 PARTITION="${PARTITION:-aisc}"
 QOS="${QOS:-gpuext8}"
 PROJECT_DIR="${PROJECT_DIR:-$HOME/projects/agentic-memory}"
-IMAGE="${IMAGE:-/scratch/pioneer/users/mxy593/images/vllm-0.31.0.sif}"
-HF_HOME="${HF_HOME:-/scratch/pioneer/users/mxy593/hf}"
+IMAGE="${IMAGE:?set IMAGE to your vllm-0.31.0.sif}"
+HF_HOME="${HF_HOME:?set HF_HOME to your Hugging Face cache}"
 MODEL_PATH="Qwen/Qwen2.5-72B-Instruct"
 HF_HUB_ROOT="$HF_HOME/hub"
 MODEL_CACHE="$HF_HUB_ROOT/models--Qwen--Qwen2.5-72B-Instruct"
