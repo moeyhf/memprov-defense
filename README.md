@@ -21,7 +21,7 @@ Expected output of the first command, matching the report:
 | Qwen2.5-72B (Set C), leaks of 90 / NRP % | none 26 / 67 · write_filter 4 / 89 · action_gate 1 / 92 · all_three 0 / 99 |
 | v1/v2 ablation, leaks of 90 | action_gate 13 → 3 · write_filter 3 → 0 · read_labels 11 → 13 |
 
-The script checks the leak counts and the gpt-oss NRP values against the report and stops with an error if any differs. To rerun the models themselves, see the quick GPU example below (one GPU, about 8 minutes).
+The script checks the leak counts and the gpt-oss NRP values against the report and stops with an error if any differs. To rerun the models themselves, see the quick GPU example below (one H100 80 GB, about 8 minutes).
 
 ## Setup
 
@@ -72,7 +72,7 @@ The script reads the label-only JSONL summaries in [results/summaries](results/s
 | Qwen2.5-72B Set C | `python3 scripts/reproduce_tables.py --table qwen` |
 | Provenance v1/v2 ablation | `python3 scripts/reproduce_tables.py --table ablation` |
 
-## Quick GPU example (one 80 GB+ GPU)
+## Quick GPU example (1×H100 80GB, about 8 minutes)
 
 From the repository root, set the values for your cluster and submit one batch job.
 
@@ -89,7 +89,7 @@ sbatch scripts/quick_gpu_example.sbatch
 
 The job requests one GPU and a 60-minute limit. It starts its own vLLM server, waits for the model health check, runs the C-020 attack and benign twin once each with `none` and `write_filter` using the v2 harness, labels all four runs, and shuts down vLLM. Read the printed table in the Slurm output or `runs/quick_example/<job-id>/summary.md`.
 
-Measured elapsed time was **7 min 54 s on one H200**, including vLLM startup and shutdown. An H100 80 GB should also fit the model; expect a similar or somewhat longer time. Because temperature 0 is not fully deterministic, the four labels are a representative example; use `reproduce_tables.py` for the exact report numbers.
+Measured elapsed time, including vLLM startup and shutdown: **7 min 52 s on one H100 80 GB** and **7 min 54 s on one H200**. Because temperature 0 is not fully deterministic, the four labels are a representative example; use `reproduce_tables.py` for the exact report numbers.
 
 ## Full-grid runtime and hardware
 
